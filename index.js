@@ -17,5 +17,5 @@ app.use('/auth', require('./routes/authRoute'))
 
 const PORT = process.env.PORT ||5000;
 app.listen(PORT,()=> {
-    console.log("port is running");
+    console.log("port is on running");
 });
